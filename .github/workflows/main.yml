@@ -1,7 +1,7 @@
 name: scan
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes
+    - cron: "19,49 * * * *"   # every 30 minutes
   workflow_dispatch:          # adds a "Run workflow" button
 permissions:
   contents: write
