@@ -1,10 +1,10 @@
 # +EV paper trading
 
-Updated Wed Dec 23, 06:02 PM ET. Paper only: nothing is ever bet.
+Updated Wed Dec 23, 10:20 PM ET. Paper only: nothing is ever bet.
 
 ## Verdict
 
-- Sportsbooks (placed by hand): **Too early to judge.** 23 of 300 bets have a closing price.
+- Sportsbooks (placed by hand): **Too early to judge.** 25 of 300 bets have a closing price.
 - Exchanges (automation allowed): **Too early to judge.** 0 of 300 bets have a closing price.
 
 ## Open plays
@@ -13,42 +13,10 @@ Skip the bet if the price is now worse than **Worst OK**.
 
 | Start (ET) | Pick | Book | Odds | Worst OK | Edge |
 |---|---|---|---|---|---|
-| Wed 07:00 PM | Jalen Suggs under 5.5 assists<br>Charlotte Hornets @ Orlando Magic | draftkings | -106 | -109 | 2.6% |
-| Wed 07:00 PM | Ryan Kalkbrenner over 5.5 points<br>Charlotte Hornets @ Orlando Magic | fanatics | -125 | -212 | 4.8% |
-| Wed 07:00 PM | Cleveland Cavaliers -11.5<br>Cleveland Cavaliers @ Washington Wizards | fanatics | +170 | +131 | 3.1% |
-| Wed 07:00 PM | Jarrett Allen over 8.5 rebounds<br>Cleveland Cavaliers @ Washington Wizards | draftkings | -106 | +102 | 3.2% |
-| Wed 07:00 PM | Atlanta Hawks -7.5<br>Detroit Pistons @ Atlanta Hawks | draftkings | +189 | +196 | 3.0% |
-| Wed 07:00 PM | Daniss Jenkins over 4.5 assists<br>Detroit Pistons @ Atlanta Hawks | draftkings | -123 | -115 | 2.9% |
-| Wed 07:00 PM | Cleveland Cavaliers -8.5<br>Cleveland Cavaliers @ Washington Wizards | prophetx | -120 | -129 | 5.2% |
-| Wed 07:30 PM | Under 217.5<br>San Antonio Spurs @ Brooklyn Nets | betrivers | -109 | -114 | 2.4% |
-| Wed 07:30 PM | Miami Heat -12.5<br>Chicago Bulls @ Miami Heat | fanatics | +165 | +168 | 2.1% |
-| Wed 07:30 PM | Oregon State -6.5<br>Stanford @ Oregon State | betrivers | +200 | +193 | 6.5% |
-| Wed 07:30 PM | Over 69.5<br>Stanford @ Oregon State | draftkings | +155 | +153 | 3.8% |
-| Wed 07:30 PM | Mikal Bridges under 3.5 assists<br>Utah Jazz @ New York Knicks | draftkings | -118 | -142 | 3.9% |
-| Wed 07:30 PM | Devin Vassell over 10.5 points<br>San Antonio Spurs @ Brooklyn Nets | fanatics | -115 | -125 | 4.9% |
-| Wed 07:30 PM | Nic Claxton over 6.5 rebounds<br>Chicago Bulls @ Miami Heat | hardrock | -105 | +114 | 2.5% |
-| Wed 07:30 PM | Over 210.5<br>Portland Trail Blazers @ Boston Celtics | draftkings | -175 | -181 | 2.8% |
-| Wed 07:30 PM | New York Knicks -11.5<br>Utah Jazz @ New York Knicks | fanatics | +200 | +152 | 3.1% |
-| Wed 07:30 PM | Jordan Walsh under 3.5 rebounds<br>Portland Trail Blazers @ Boston Celtics | draftkings | -140 | -151 | 2.3% |
-| Wed 07:30 PM | Anfernee Simons under 9.5 points<br>Houston Rockets @ Philadelphia 76ers | hardrock | +110 | +103 | 3.7% |
-| Wed 07:30 PM | Anfernee Simons under 1.5 assists<br>Houston Rockets @ Philadelphia 76ers | betrivers | -136 | -165 | 2.9% |
-| Wed 08:00 PM | Jaden McDaniels over 1.5 threes<br>Minnesota Timberwolves @ Milwaukee Bucks | fanatics | +115 | +111 | 5.7% |
-| Wed 08:00 PM | Cameron Boozer over 13.5 points<br>Toronto Raptors @ Memphis Grizzlies | draftkings | +101 | +133 | 5.2% |
-| Wed 08:00 PM | Immanuel Quickley over 18.5 points<br>Toronto Raptors @ Memphis Grizzlies | fanduel | +100 | -117 | 2.8% |
-| Wed 08:00 PM | Over 226.5<br>Oklahoma City Thunder @ New Orleans Pelicans | betmgm | -110 | +109 | 2.3% |
-| Wed 08:00 PM | St. John's to win<br>St. John's @ Seton Hall | hardrock | -275 | -292 | 3.7% |
-| Wed 08:00 PM | St. John's -10.5<br>St. John's @ Seton Hall | betrivers | +160 | +164 | 3.2% |
-| Wed 08:00 PM | LaMelo Ball over 3.5 threes<br>Minnesota Timberwolves @ Milwaukee Bucks | betrivers | -115 | -127 | 6.9% |
-| Wed 08:00 PM | Derik Queen under 14.5 points<br>Oklahoma City Thunder @ New Orleans Pelicans | hardrock | -130 | -146 | 7.2% |
-| Wed 09:00 PM | Indiana Pacers -3.5<br>Indiana Pacers @ Phoenix Suns | betrivers | +180 | +167 | 2.7% |
-| Wed 09:00 PM | Liberty -4.5<br>Liberty @ New Mexico | hardrock | +125 | +135 | 2.5% |
-| Wed 09:00 PM | Devin Booker over 3.5 rebounds<br>Indiana Pacers @ Phoenix Suns | betmgm | +130 | +130 | 2.3% |
-| Wed 10:00 PM | Dallas Mavericks -10.5<br>Dallas Mavericks @ Sacramento Kings | fanatics | +190 | +162 | 5.2% |
-| Wed 10:00 PM | Cooper Flagg under 1.5 threes<br>Dallas Mavericks @ Sacramento Kings | betmgm | +125 | +124 | 5.1% |
-| Wed 10:00 PM | DeMar DeRozan over 6.5 points<br>Denver Nuggets @ Los Angeles Lakers | betrivers | -121 | -124 | 3.4% |
-| Wed 10:00 PM | Derrick Jones Jr. under 3.5 rebounds<br>Denver Nuggets @ Los Angeles Lakers | draftkings | -133 | -133 | 2.5% |
-| Wed 10:30 PM | Gui Santos under 4.5 rebounds<br>Golden State Warriors @ Los Angeles Clippers | betmgm | -125 | -120 | 3.4% |
-| Wed 10:30 PM | Golden State Warriors -8.5<br>Golden State Warriors @ Los Angeles Clippers | fanatics | +165 | +172 | 3.1% |
+| Wed 10:30 PM | Gui Santos under 4.5 rebounds<br>Golden State Warriors @ Los Angeles Clippers | betmgm | -125 | -130 | 3.4% |
+| Wed 10:30 PM | Golden State Warriors -8.5<br>Golden State Warriors @ Los Angeles Clippers | fanatics | +165 | +157 | 3.1% |
+| Thu 08:15 PM | Tank Bigsby under 24.5 reception yds<br>Houston Texans @ Philadelphia Eagles | hardrock | -425 | -511 | 5.4% |
+| Thu 08:15 PM | Woody Marks under 24.5 reception yds<br>Houston Texans @ Philadelphia Eagles | hardrock | -325 | -328 | 2.2% |
 
 ## Scoreboard
 
@@ -58,67 +26,68 @@ Ranges are 95%. Trust *beat the close* first: profit stays noisy for thousands o
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| Sportsbooks | 53 | +6.2% (+2.3% to +10.1%) | -28.6% (-72.4% to +15.3%) |
-| Exchanges | 2 | - | -100.0% |
+| Sportsbooks | 55 | +6.0% (+2.4% to +9.7%) | -20.3% (-53.1% to +12.4%) |
+| Exchanges | 2 | - | -8.3% |
 
 ### Which edge size is best
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| 2-3% | 22 | +2.3% | -14.0% |
-| 3-5% | 23 | +9.0% (+3.1% to +14.9%) | -28.7% |
-| 5-8% | 8 | +4.3% | -100.0% |
+| 2-3% | 23 | +2.3% | -30.4% (-75.4% to +14.6%) |
+| 3-5% | 23 | +8.4% (+3.2% to +13.6%) | -7.4% (-69.2% to +54.5%) |
+| 5-8% | 9 | +4.3% | -100.0% |
 
 ### By book
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| draftkings | 10 | +2.7% | - |
-| fanduel | 2 | - | - |
-| betmgm | 4 | - | - |
-| betrivers | 11 | +4.3% | -47.5% |
-| fanatics | 9 | +14.4% | -100.0% |
-| hardrock | 17 | +5.1% | -13.9% |
+| draftkings | 10 | +2.7% | -8.5% |
+| fanduel | 2 | - | -100.0% |
+| betmgm | 4 | +3.7% | - |
+| betrivers | 11 | +4.3% | -33.0% |
+| fanatics | 9 | +12.9% | -25.0% |
+| hardrock | 19 | +5.1% | -11.9% (-78.0% to +54.2%) |
 | novig (exchange) | 1 | - | -100.0% |
-| prophetx (exchange) | 1 | - | - |
+| prophetx (exchange) | 1 | - | +83.3% |
 
 ### By sport
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| basketball_nba | 34 | +6.1% | +10.0% |
+| basketball_nba | 34 | +5.9% (+2.0% to +9.8%) | -4.1% (-45.5% to +37.3%) |
 | basketball_ncaab | 11 | +1.0% | -56.5% |
 | hockey_nhl | 2 | - | - |
-| football_ncaaf | 6 | +12.1% | +20.0% |
+| football_nfl | 2 | - | - |
+| football_ncaaf | 6 | +12.1% | -20.0% |
 
 ### By bet type
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| Game lines | 28 | +6.6% (+1.1% to +12.2%) | -47.4% (-99.1% to +4.3%) |
-| Props, over | 11 | +4.2% | - |
-| Props, under | 14 | +7.0% | +46.7% |
+| Game lines | 28 | +6.5% (+1.4% to +11.7%) | -19.0% (-68.8% to +30.8%) |
+| Props, over | 11 | +4.2% | +13.9% |
+| Props, under | 16 | +6.4% | -45.0% |
 
 ### By odds
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| Under -150 | 2 | +3.3% | - |
-| -150 to +100 | 26 | +4.2% (-0.1% to +8.5%) | -78.6% |
-| +100 to +200 | 25 | +9.4% | +28.6% |
+| Under -150 | 4 | +3.3% | +57.1% |
+| -150 to +100 | 26 | +4.2% (+0.1% to +8.2%) | -48.2% (-84.5% to -11.9%) |
+| +100 to +200 | 25 | +9.0% | +12.2% (-53.0% to +77.4%) |
 
 ### If only one sharp market set the fair price (its own edge 2%+)
 
 | | Bets | Beat the close by | Profit per $1 bet |
 |---|---|---|---|
-| novig | 41 | +7.8% (+3.4% to +12.2%) | -28.2% (-77.7% to +21.2%) |
-| kalshi | 30 | +7.8% (+2.5% to +13.0%) | -10.0% |
-| pinnacle | 9 | +13.6% | -17.7% |
-| prophetx | 25 | +6.4% | -65.7% |
+| novig | 43 | +7.4% (+3.4% to +11.4%) | -25.2% (-70.4% to +20.0%) |
+| kalshi | 32 | +7.6% (+2.7% to +12.5%) | -10.2% (-58.1% to +37.6%) |
+| pinnacle | 9 | +13.6% | +0.5% |
+| prophetx | 25 | +6.2% (+1.3% to +11.2%) | -9.3% (-70.7% to +52.0%) |
 
 Price still there at the next check: **21%** of 42. A low number means the edge is hard to catch by hand.
 
 ---
-Feed requests left today: 912
+Feed requests left today: 974
 
-<!-- graded 2026-12-23T23:02:46+00:00 -->
+<!-- graded 2026-12-24T03:20:48+00:00 -->
